@@ -1,0 +1,1 @@
+Ao criar um novo repositorio, voce precisa autorizar o actions para criar uma nova release
